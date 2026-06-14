@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+.env
+.venv/
+venv/
+
+# Node
+node_modules/
+build/
+dist/
+.env
+
+# Logs
+*.log
+
+# Docker
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db
+
